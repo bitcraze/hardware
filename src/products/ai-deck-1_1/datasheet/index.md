@@ -54,7 +54,7 @@ The AI-deck 1.1 version only has minor updates compared to the AI-deck 1.0. The 
 ## Package contents
 
 * 1 x AI-deck 1.1
-* 2 x Long pin headers (pin 15mm - plastic 4mm - pin 6mm)
+* 2 x Long pins 15+4+6mm
 
 ## Errata
 * GAP8 (B1) is 1.8v pin and should only be used as output from GAP8 to NINA. No workaround.

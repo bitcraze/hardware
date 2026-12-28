@@ -107,8 +107,8 @@ The Crazyflie 2.1+ is delivered as a kit that contains the following parts:
 * 5 x CCW propellers (3 spare) ([spare part](https://bitcraze.myshopify.com/collections/spare-parts/products/propeller-47-17-black))
 * 5 x CW propellers (3 spare) ([spare part](https://bitcraze.myshopify.com/collections/spare-parts/products/propeller-47-17-black))
 * 1 x Battery holder deck ([spare part](https://bitcraze.myshopify.com/collections/spare-parts-crazyflie-2-0/products/battery-holder-deck))
-* 2 x Short male deck connectors ([spare part](https://bitcraze.myshopify.com/collections/spare-parts-crazyflie-2-0/products/male-deck-connector))
-* 2 x Long male deck connectors ([spare part](https://bitcraze.myshopify.com/collections/spare-parts-crazyflie-2-0/products/male-deck-connector))
+* 2 x Short pins ([spare part](https://store.bitcraze.io/products/short-and-medium-pins))
+* 2 x Medium pins ([spare part](https://store.bitcraze.io/products/short-and-medium-pins))
 * 1 x micro-USB cable (48cm) ([spare part](https://bitcraze.myshopify.com/collections/accessories/products/micro-usb-cable-48cm))
 
 ## Errata
