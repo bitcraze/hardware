@@ -103,12 +103,12 @@ The Crazyflie 2.1+ is delivered as a kit that contains the following parts:
 * 1 x 250mAh LiPo battery ([spare part](https://bitcraze.myshopify.com/collections/spare-parts-crazyflie-2-0/products/250mah-lipo-battery))
 * 5 x 7mm DC coreless motor (1 spare) ([spare part](https://bitcraze.myshopify.com/collections/spare-parts-crazyflie-2-0/products/4-x-7-mm-dc-motor-pack-for-crazyflie-2))
 * 6 x 7mm motor mounts (2 spare) ([spare part](https://bitcraze.myshopify.com/collections/spare-parts-crazyflie-2-0/products/crazyflie-2-0-4-x-spare-7-mm-motor-mounts))
-* 1 x Foam battery pad
+* 1 x Foam battery pad ([spare part](https://store.bitcraze.io/products/foam-pad))
 * 5 x CCW propellers (3 spare) ([spare part](https://bitcraze.myshopify.com/collections/spare-parts/products/propeller-47-17-black))
 * 5 x CW propellers (3 spare) ([spare part](https://bitcraze.myshopify.com/collections/spare-parts/products/propeller-47-17-black))
 * 1 x Battery holder deck ([spare part](https://bitcraze.myshopify.com/collections/spare-parts-crazyflie-2-0/products/battery-holder-deck))
-* 2 x Short male deck connectors ([spare part](https://bitcraze.myshopify.com/collections/spare-parts-crazyflie-2-0/products/male-deck-connector))
-* 2 x Long male deck connectors ([spare part](https://bitcraze.myshopify.com/collections/spare-parts-crazyflie-2-0/products/male-deck-connector))
+* 2 x Short pins ([spare part](https://store.bitcraze.io/products/short-and-medium-pins))
+* 2 x Medium pins ([spare part](https://store.bitcraze.io/products/short-and-medium-pins))
 * 1 x micro-USB cable (48cm) ([spare part](https://bitcraze.myshopify.com/collections/accessories/products/micro-usb-cable-48cm))
 
 ## Errata

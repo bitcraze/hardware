@@ -154,8 +154,8 @@ The Crazyflie Bolt 1.1 is delivered as a kit that contains the following parts:
 * 1 x Crazyflie Bolt 1.1 (with battery cable attached)
 * 1 x External antenna (with u.FL connector)
 * 4 x ESC connector cables
-* 2 x Short male deck connectors ([spare part](https://bitcraze.myshopify.com/collections/spare-parts-crazyflie-2-0/products/male-deck-connector))
-* 2 x Long male deck connectors ([spare part](https://bitcraze.myshopify.com/collections/spare-parts-crazyflie-2-0/products/male-deck-connector))
+* 2 x Short pins ([spare part](https://store.bitcraze.io/products/short-and-medium-pins))
+* 2 x Medium pins ([spare part](https://store.bitcraze.io/products/short-and-medium-pins))
 
 ## Errata
 

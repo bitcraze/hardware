@@ -110,8 +110,8 @@ The Crazyflie 2.1 Brushlessis delivered as a kit that contains the following par
 * 5 x CCW 55-35 propellers (3 spare)
 * 5 x CW 55-35 propellers (3 spare)
 * 1 x Battery holder deck
-* 2 x Short male deck connectors
-* 2 x Medium male deck connectors
+* 2 x Short pins
+* 2 x Medium pins
 * 1 x micro-USB cable (48cm)
 * 1 x Tiny philips screw driver
 
